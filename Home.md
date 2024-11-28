@@ -24,9 +24,3 @@ This wiki provides in-depth documentation, guides, and examples to help you use 
 To get started, check out the [Installation Guide](https://github.com/quintenmbusiness/PhpAstCodeGenerationHelper/wiki/Installation) or explore the [Usage Examples](https://github.com/quintenmbusiness/PhpAstCodeGenerationHelper/wiki/Usage-Examples) section.
 
 ---
-
-## **Contributing**
-
-Interested in contributing? Visit the [Contribution Guidelines](https://github.com/quintenmbusiness/PhpAstCodeGenerationHelper/wiki/Contributing) page.
-
----
