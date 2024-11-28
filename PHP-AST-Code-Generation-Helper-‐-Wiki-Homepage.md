@@ -1,6 +1,4 @@
 
-# PHP AST Code Generation Helper - Wiki Homepage
-
 Welcome to the official Wiki for **PHP AST Code Generation Helper**!  
 This wiki provides in-depth documentation, guides, and examples to help you use the package effectively.
 
